@@ -2,8 +2,10 @@ Welcome to the FormFit wiki!
 
 Our Team
 
-* Mitchell Aucoin | (mightyadamyoung)
-* Samuel Bowden   | (sbowde4)
-* Jordan Hendl    | ()
-* Amber Johnson   | (amberrj96)
-* Ben Nguyen      | (thien12313)
+| Name            | Github Username |
+|-----------------|:----------------|
+| Mitchell Aucoin | mightyadamyoung | 
+| Samuel Bowden   | sbowde4         |
+| Jordan Hendl    | ()              |
+| Amber Johnson   | amberrj96       |
+| Ben Nguyen      | thien12313      |
