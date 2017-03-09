@@ -2,7 +2,7 @@ Welcome to the FormFit wiki!
 
 Our Team
 
-* Mitchell Aucoin <mightyadamyoung>
+* Mitchell Aucoin (mightyadamyoung)
 * Samuel Bowden   <sbowde4>
 * Jordan Hendl    <>
 * Amber Johnson   <amberrj96>
